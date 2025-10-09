@@ -1,7 +1,5 @@
 # Hi there, I'm Jonathan 👋
 
-![Jonathan Lafleur](https://media.licdn.com/dms/image/v2/C5603AQEFaiCrW9POBA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1517715105723?e=1762992000&v=beta&t=ZOA1IYPY-vvY24tqB8gwyZaqeHlZau6jAfTuexjujzo)
-
 These days, I’m a **DevOps Engineer at [Gluwa Technology](https://gluwa.com)** — the folks behind **Creditcoin** & **Spacecoin** (and other things). I spend most of my time making sure things don’t catch fire (and if they do, I automate the water hoses).
 
 I’ve been at this for two decades now. I started as a backend developer, took on enough frontend work to be useful, and kept stepping in on the operations side whenever teams needed support. Being the go-to sysadmin showed me how much I enjoy that work, so I leaned in and now focus on DevOps full time.
