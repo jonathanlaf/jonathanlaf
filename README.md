@@ -1,6 +1,6 @@
 # Hi there, I'm Jonathan 👋
 
-These days, I’m a **DevOps Engineer at [Gluwa Technology](https://gluwa.com)** — the folks behind **Creditcoin** & **Spacecoin** (and other things). I spend most of my time making sure things don’t catch fire (and if they do, I automate the water hoses).
+These days, I’m a **DevOps Engineer** — I spend most of my time making sure things don’t catch fire (and if they do, I automate the water hoses).
 
 I’ve been at this for two decades now. I started as a backend developer, took on enough frontend work to be useful, and kept stepping in on the operations side whenever teams needed support. Being the go-to sysadmin showed me how much I enjoy that work, so I leaned in and now focus on DevOps full time.
 
